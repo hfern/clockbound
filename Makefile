@@ -10,3 +10,6 @@ test-format:
 test-python:
 	uv run coverage run -m unittest discover src
 	uv run coverage report
+
+test: test-format test-python
+	@echo "All tests passed!"

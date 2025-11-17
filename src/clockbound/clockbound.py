@@ -197,7 +197,7 @@ class TimeBound:
 
     @property
     def error_ns(self) -> int:
-        """Return the error bound in nanoseconds."""
+        """Return the error in nanoseconds."""
         return (self.latest - self.earliest) // 2
 
     @property

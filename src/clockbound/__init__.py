@@ -1,5 +1,5 @@
 from clockbound.clockbound import Clockbound, Snapshot as Snapshot, TimeBound
-
+from clockbound.errors import ClockboundError as ClockboundError
 
 _cb: Clockbound | None = None
 
