@@ -16,6 +16,13 @@ Minimizing your NTP error is outside of the scope of this project, but you can e
 * EC2 using default Amazon Time Sync Service: +/- 500 µs - 2 ms
 * EC2 with PTP Hardware Clock: "+/- 40 µs"
 
+## Installation
+
+This package is available on PyPI as `clockbound`, and can be installed via pip (or your favorite Python package manager):
+
+```bash
+pip install clockbound
+```
 
 ## API
 
